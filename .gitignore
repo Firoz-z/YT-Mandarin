@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local-only
+client_secret.json
+.env
+.venv/
+venv/
+
+# Generated artifacts
+temp/
+output/
+*.mp4
+*.mp3
+# ...but DO keep the bundled background-music tracks
+!music/*.mp3
+
+# Cached CC-CEDICT (downloaded at runtime, do not commit)
+cedict_ts.u8
